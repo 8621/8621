@@ -9,7 +9,7 @@
 - **读书笔记 AI Skill**（仓库：[8621/reading-notes-skill](https://github.com/8621/reading-notes-skill)）：面向深度阅读的知识提炼与卡片化沉淀工作流。
 - **《凡人修仙传》小卡制作指南**（仓库：[8621/anime-fan-card-maker](https://github.com/8621/anime-fan-card-maker)）：结合特定文化语境的 AI 视觉卡片生成模板与实践。
 - **Termius 安卓端汉化研究**（仓库：[8621/termius-android-zh-cn](https://github.com/8621/termius-android-zh-cn)）：移动端 SSH 工具的简体中文汉化方案与实机测试记录。
-- **个人数字图书馆**（[read.wenyeji.com](https://read.wenyeji.com/)｜仓库：[8621/personal-library-oss](https://github.com/8621/personal-library-oss)）：支持多渠道内容归档、自动分类与网页阅读的轻量级个人知识库系统。
+- **个人数字图书馆** 仓库：[8621/personal-library-oss](https://github.com/8621/personal-library-oss)）：支持多渠道内容归档、自动分类与网页阅读的轻量级个人知识库系统。
 
 ---
 
